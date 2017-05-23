@@ -68,7 +68,7 @@ You should see the following report:
 
 There is an official NSE script to check if a system has been infected with the implant DOUBLEPULSAR called smb-double-pulsar-backdoor. If you are running a recent version of Nmap, just run the following command:
 
-    $nmap --script smb-vuln-ms17-010 -p445 <target> 
+    $nmap --script smb-double-pulsar-backdoor -p445 <target> 
 
 Vulnerable hosts will return the following report:
 
