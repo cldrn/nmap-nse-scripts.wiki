@@ -4,7 +4,7 @@ The script smb-vuln-ms17-010 detects Microsoft SMBv1 servers vulnerable to a rem
 
 ## How do I run this script?
 
-Before anything else, make sure you have a recent version of Nmap (7.x). This script uses Lua 5.3 functionality and older versions of Nmap (6.x) use Lua 5.2. The script will be included as soon as possible in the latest release. This instructions are for users who want to run the script in their existing installations.
+Before anything else, make sure you have a recent version of Nmap (7.x). This script uses Lua 5.3 functionality and older versions of Nmap (6.x) use Lua 5.2. The script will be included as soon as possible in the latest release. However, if you want to help me test it, here are the steps to run it.
 
 Download smb.lua from this repository and place it in your nselib directory:
 * Linux - /usr/share/nmap/nselib/ or /usr/local/share/nmap/nselib/
