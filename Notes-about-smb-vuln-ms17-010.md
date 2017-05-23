@@ -30,6 +30,8 @@ The script attempts to connect to the 'IPC$' tree and execute a transaction on F
 
 The script requires access to IPC$. Systems configured to restrict anonymous access to IPC$ need to provide credentials for the vulnerability check.
 
+    $nmap --script smb-vuln-ms17-010 --script-args smbuser=<user>,smbpass=<pass> -p445 <target> 
+
 ## How do I know a machine is vulnerable?
 
 A vulnerable host returns the following report:
